@@ -1,20 +1,20 @@
 {
-  "name": "newspaper3k",
-  "package": "newspaper3k",
-  "version": "1.0.0",
-  "title": "مكتبة newspaper3k — مكتبة newspaper للغة APL للغة APL",
-  "description": "مكتبة newspaper للغة APL. كلمات عربية للغة APL تلف حزمة newspaper.",
-  "entry": "newspaper3k_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "newspaper3k"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "newspaper3k"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-newspaper3k"
+ "name": "newspaper3k",
+ "package": "newspaper3k",
+ "version": "1.0.0",
+ "title": "مكتبة newspaper3k للغة APL",
+ "description": "مكتبة newspaper للغة APL. كلمات عربية للغة APL تلف حزمة newspaper.",
+ "entry": "newspaper3k_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "newspaper3k"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "newspaper3k"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-newspaper3k"
 }
